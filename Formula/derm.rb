@@ -14,19 +14,19 @@ class Derm < Formula
   # on_intel inside on_macos (FormulaAudit/ComponentsOrder).
   on_macos do
     on_arm do
-      url "https://github.com/aetiusgular/derm/releases/download/v0.1.3/derm-0.1.3-macos.zip"
-      sha256 "00266a384979f209aab591917641110de593fa6e9360851a53711b9567a60080"
+      url "https://github.com/aetiusgular/derm/releases/download/v0.1.4/derm-0.1.4-macos.zip"
+      sha256 "b20f86b4573d808a479d497957e9b7e1e226758545fbb2bd959d51f0141bde93"
     end
     on_intel do
-      url "https://github.com/aetiusgular/derm/releases/download/v0.1.3/derm-0.1.3-macos.zip"
-      sha256 "00266a384979f209aab591917641110de593fa6e9360851a53711b9567a60080"
+      url "https://github.com/aetiusgular/derm/releases/download/v0.1.4/derm-0.1.4-macos.zip"
+      sha256 "b20f86b4573d808a479d497957e9b7e1e226758545fbb2bd959d51f0141bde93"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/aetiusgular/derm/releases/download/v0.1.3/derm-0.1.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b9776bbcfd7e2729b772f22e2c50f577c6e01dff8ab565aaeb5296535a701a33"
+      url "https://github.com/aetiusgular/derm/releases/download/v0.1.4/derm-0.1.4-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "baa16b25bad0f3ba70df0fb29cecdfab2ffb167daf60b367b3f135f3dead8bfd"
     end
   end
 
