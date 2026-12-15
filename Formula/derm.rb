@@ -21,29 +21,29 @@ class Derm < Formula
   # on_intel inside on_macos (FormulaAudit/ComponentsOrder).
   on_macos do
     on_arm do
-      url "https://github.com/aetiusgular/derm/releases/download/v0.2.0/derm-0.2.0-macos.zip"
-      sha256 "6ac605ed493ab8f9f84f123ce3390d9f4905a110b2427a88ec21ab204452ff61"
+      url "https://github.com/aetiusgular/derm/releases/download/v0.2.1/derm-0.2.1-macos.zip"
+      sha256 "d58584def27404bf3ec05719d4c4301cb677fa45774dd8a407218f060acbcff6"
 
       resource "vm-derm" do
-        url "https://github.com/aetiusgular/derm/releases/download/v0.2.0/derm-0.2.0-aarch64-unknown-linux-musl.tar.gz"
-        sha256 "97f372cc831de9a611636b4cff3d8f3228c60cf159e6bdf5ca623b451886af53"
+        url "https://github.com/aetiusgular/derm/releases/download/v0.2.1/derm-0.2.1-aarch64-unknown-linux-musl.tar.gz"
+        sha256 "0608a1f44b2f5e70b74a9891510f2a73b61c4e20199e1c65045715cfce2e076b"
       end
     end
     on_intel do
-      url "https://github.com/aetiusgular/derm/releases/download/v0.2.0/derm-0.2.0-macos.zip"
-      sha256 "6ac605ed493ab8f9f84f123ce3390d9f4905a110b2427a88ec21ab204452ff61"
+      url "https://github.com/aetiusgular/derm/releases/download/v0.2.1/derm-0.2.1-macos.zip"
+      sha256 "d58584def27404bf3ec05719d4c4301cb677fa45774dd8a407218f060acbcff6"
 
       resource "vm-derm" do
-        url "https://github.com/aetiusgular/derm/releases/download/v0.2.0/derm-0.2.0-x86_64-unknown-linux-musl.tar.gz"
-        sha256 "e25feb7c16249177e1e572dae0fb5b915e0fb7e1a641d7c164d410fb71bce07e"
+        url "https://github.com/aetiusgular/derm/releases/download/v0.2.1/derm-0.2.1-x86_64-unknown-linux-musl.tar.gz"
+        sha256 "c311dde5ccf17008212e3c60ed55bbbc6012321b8a48ac8d6e4c6a56effe2e19"
       end
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/aetiusgular/derm/releases/download/v0.2.0/derm-0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e25feb7c16249177e1e572dae0fb5b915e0fb7e1a641d7c164d410fb71bce07e"
+      url "https://github.com/aetiusgular/derm/releases/download/v0.2.1/derm-0.2.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c311dde5ccf17008212e3c60ed55bbbc6012321b8a48ac8d6e4c6a56effe2e19"
     end
   end
 
